@@ -1,8 +1,10 @@
+#[derive(Debug)]
 pub struct Gate {
     pub gate: String,
     pub qubits: Vec<usize>,
 }
 
+#[derive(Debug)]
 pub struct Circuit {
     pub n_qubits: usize,
     gates: Vec<Gate>,

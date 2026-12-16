@@ -8,8 +8,8 @@ license = "Apache-2.0"
 version = "0.1.0"
 
 [workspace.dependencies]
-pyo3 = { version = "0.23", features = ["extension-module", "abi3-py39"]}
-num-complex = "0.4"
-thiserror = "2"
-qh-ir = { path = "crates/qh-ir/" }
-qh-py = { path = "crates/qh-py/" }
+#pyo3 = { version = "0.23", features = ["extension-module", "abi3-py39"]}
+#num-complex = "0.4"
+#thiserror = "2"
+#qh-ir = { path = "crates/qh-ir/" }
+#qh-py = { path = "crates/qh-py/" }

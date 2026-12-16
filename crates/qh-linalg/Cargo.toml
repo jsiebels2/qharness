@@ -1,0 +1,10 @@
+[package]
+name = "qh-linalg"
+edition.workspace = true
+license.workspace = true
+version.workspace = true
+
+
+[dependencies]
+num-complex = "0.4.6"
+

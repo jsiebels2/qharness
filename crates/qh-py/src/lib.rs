@@ -1,6 +1,7 @@
 use pyo3::exceptions::PyValueError;
 use pyo3::prelude::*;
 use qh_ir::circuit::{Circuit, Gate};
+use qh_res::results::write_parsed_circuit;
 
 // need to addjust the RawInst to fit a CircuitInstruction
 type RawInst = (String, Vec<usize>, Vec<usize>, Vec<usize>);
@@ -17,6 +18,7 @@ fn parse_circuit(n_qubits: usize, instruction: Vec<RawInst>) -> PyResult<usize> 
             qubits: qubits,
         });
     }
+    write_parsed_circuit(c);
     Ok(1)
 }
 

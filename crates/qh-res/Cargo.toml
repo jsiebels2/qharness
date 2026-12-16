@@ -1,0 +1,9 @@
+[package]
+name = "qh-res"
+edition.workspace = true
+license.workspace = true
+version.workspace = true
+
+[dependencies]
+qh-ir = { path = "../qh-ir" }
+
